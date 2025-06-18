@@ -24,4 +24,11 @@ Eleanor uses the task and deadline organization features of StudyNest to add the
 
 ### Scenario 1:
 
-1. 
+1. As a student, I want to eliminate the wasted time coordination between my peers and I want a simpler way of viewing each other's schedules. 
+2. As a student, I have a hefty schedule between my academics and extracurriculars, I want to be able to view and have easy access to my deadlines and assignments. 
+3. As a student, I want to be able to coordinate and organize my study material within the dates of my finals.
+
+### Scenario 2:
+1. As a student, I want to make sure my application deadlines are clear to me and easy to navigate.
+2. As a student, I want to easily be able to see what tasks I have completed and not completed. 
+3. As a student, I want to make sure everything I need is easily organized in one location.
