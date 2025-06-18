@@ -11,4 +11,4 @@ Eleanor is not necessarily accustomed with heavy technology usage and is used to
 ## Scenarios
 
 ### Final Exams
-Eleanor is almost finished with 
+Eleanor is almost finished with her college career and cannot afford to be disorganized. She wants to be able to study alongside with her peers to get the most out of her free study time in between classes and her internship. Along with this, she wants to make sure her study materials are well organized and are in coordination with the dates of her final exams.
