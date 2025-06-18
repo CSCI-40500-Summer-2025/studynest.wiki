@@ -12,3 +12,12 @@ Eleanor is not necessarily accustomed with heavy technology usage and is used to
 
 ### Final Exams
 Eleanor is almost finished with her college career and cannot afford to be disorganized. She wants to be able to study alongside with her peers to get the most out of her free study time in between classes and her internship. Along with this, she wants to make sure her study materials are well organized and are in coordination with the dates of her final exams.
+
+Eleanor uses StudyNest to upload her schedule to group up with her peers to find mutual time availabilities to make the most of her time between her classes and internships. She becomes apart of a few study groups depending on her classes and is now able to optimize her time and keep her study groups and study material consistent with one another. 
+
+### Law School Applications 
+Since Eleanor is a senior pre-law student, she needs to prioritize law school applications. She wants to be able to keep track of application deadlines, what applications she has or hasn't completed, and have all her application materials all in one place. 
+
+Eleanor uses the task and deadline organization features of StudyNest to add the deadlines of her law school applications, what tasks she has or has not completed being able to know how much progress she has made, and have all her application materials available. This makes Eleanors application process much more organized as it is all in one organized location.  
+
+### User Stories
