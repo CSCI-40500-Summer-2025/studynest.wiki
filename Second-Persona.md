@@ -10,5 +10,5 @@ Eleanor is not necessarily accustomed with heavy technology usage and is used to
 
 ## Scenarios
 
-# Final Exams
+### Final Exams
 Eleanor is almost finished with 
