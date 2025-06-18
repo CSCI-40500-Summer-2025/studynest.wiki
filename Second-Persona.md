@@ -20,4 +20,4 @@ Since Eleanor is a senior pre-law student, she needs to prioritize law school ap
 
 Eleanor uses the task and deadline organization features of StudyNest to add the deadlines of her law school applications, what tasks she has or has not completed being able to know how much progress she has made, and have all her application materials available. This makes Eleanors application process much more organized as it is all in one organized location.  
 
-### User Stories
+## User Stories
