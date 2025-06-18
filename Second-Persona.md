@@ -8,7 +8,7 @@ She had previously made a career path switch from mathematics to pre-law after r
 
 Eleanor is not necessarily accustomed with heavy technology usage and is used to doing things on paper. However, with the amount of information she needs to remember, paper is not an efficient or feasible form of organization for her anymore. She realized she needs to make the switch to technology for organization.  
 
-##Scenarios
+## Scenarios
 
-#Final Exams
+# Final Exams
 Eleanor is almost finished with 
