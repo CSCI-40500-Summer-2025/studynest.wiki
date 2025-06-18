@@ -10,7 +10,7 @@ Eleanor is not necessarily accustomed with heavy technology usage and is used to
 
 ## Scenarios
 
-### Final Exams
+### Final Exam Preparation
 Eleanor is almost finished with her college career and cannot afford to be disorganized. She wants to be able to study alongside with her peers to get the most out of her free study time in between classes and her internship. Along with this, she wants to make sure her study materials are well organized and are in coordination with the dates of her final exams.
 
 Eleanor uses StudyNest to upload her schedule to group up with her peers to find mutual time availabilities to make the most of her time between her classes and internships. She becomes apart of a few study groups depending on her classes and is now able to optimize her time and keep her study groups and study material consistent with one another. 
@@ -22,13 +22,13 @@ Eleanor uses the task and deadline organization features of StudyNest to add the
 
 ## User Stories
 
-### Scenario 1:
+### Scenario 1: Final Exam Preparation
 
 1. As a student, I want to eliminate the wasted time coordination between my peers and I want a simpler way of viewing each other's schedules. 
 2. As a student, I have a hefty schedule between my academics and extracurriculars, I want to be able to view and have easy access to my deadlines and assignments. 
 3. As a student, I want to be able to coordinate and organize my study material within the dates of my finals.
 
-### Scenario 2:
+### Scenario 2: Law School Applications 
 1. As a student, I want to make sure my application deadlines are clear to me and easy to navigate.
 2. As a student, I want to easily be able to see what tasks I have completed and not completed. 
 3. As a student, I want to make sure everything I need is easily organized in one location.
